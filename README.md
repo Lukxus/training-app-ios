@@ -25,6 +25,20 @@ O repositório contém o primeiro scaffold nativo em SwiftUI, incluindo:
 
 Persistência, GPS, importação efetiva do Mi Fitness e testes no aparelho serão implementados nas próximas etapas.
 
+## Versão gratuita no Expo Go
+
+A versão utilizável sem Mac e sem Apple Developer Program está em [`expo-app`](expo-app). Ela roda dentro do Expo Go no iPhone e já contém agenda, academia, PRs, corrida intervalada e notificações locais.
+
+No Windows:
+
+```powershell
+cd expo-app
+npm.cmd install
+npm.cmd start
+```
+
+Consulte [`expo-app/README.md`](expo-app/README.md) para a instalação e as limitações desta modalidade.
+
 ## Tecnologia
 
 - SwiftUI
@@ -42,4 +56,3 @@ open TrainingApp.xcodeproj
 ```
 
 As instruções completas estão em [docs/INSTALL_IPHONE.md](docs/INSTALL_IPHONE.md).
-
